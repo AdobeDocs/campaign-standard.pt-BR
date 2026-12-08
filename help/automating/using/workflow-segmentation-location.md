@@ -56,11 +56,11 @@ Você pode enviar um email de direcionamento para clientes com ofertas em suas l
 1. Arraste e solte uma atividade [Segmentação](../../automating/using/segmentation.md) e clique duas vezes nela.
 1. Clique no segmento e abra a transição para segmentar as pessoas na primeira cidade. Neste caso, Boston.
 1. Arraste e solte a **[!UICONTROL Location]** e selecione **[!UICONTROL City]** com o operador **[!UICONTROL equals to]** e o valor **[!UICONTROL Boston]**.
-Observação: para acessar todas as pessoas que digitaram Boston, desmarque a opção que faz distinção entre maiúsculas e minúsculas.
+Observação: para acessar todas as pessoas que digitaram Boston, desmarque a opção que diferencia maiúsculas de minúsculas.
 1. Clique em **[!UICONTROL Confirm]**.
 1. Em **[!UICONTROL List of outbound segments]**, clique em **[!UICONTROL Add an element]** e clique em ![](assets/edit_darkgrey-24px.png) para criar um segmento direcionado às pessoas na segunda cidade. Neste caso, Chicago.
 1. Arraste e solte a **[!UICONTROL Location]**, selecione **[!UICONTROL City]** com o operador **[!UICONTROL equals to]** e insira **[!UICONTROL Chicago]** no valor.
-1. Para acessar todas as pessoas que digitaram Chicago, desconsidere a opção que faz distinção entre maiúsculas e minúsculas.
+1. Para acessar todas as pessoas que digitaram Chicago, desmarque a opção que diferencia maiúsculas de minúsculas.
 1. Clique em **[!UICONTROL Confirm]**.
 
 ## Criação de uma entrega de email{#creating-an-email-delivery}

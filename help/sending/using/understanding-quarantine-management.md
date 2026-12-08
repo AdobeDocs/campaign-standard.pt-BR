@@ -144,11 +144,11 @@ O número máximo de tentativas a serem executadas em caso de status **[!UICONTR
 
 Também é possível cancelar a quarentena de um endereço manualmente.  Para remover manualmente um endereço da lista da quarentena, você pode removê-lo da lista ou alterar seu status para **[!UICONTROL Valid]**.
 
-* Selecione o endereço na lista **[!UICONTROL Administration > Channels > Quarantines > Addresses]** e selecione **[!UICONTROL Delete element]**.
+* Select o endereço da lista **[!UICONTROL Administration > Channels > Quarantines > Addresses]** e selecione **[!UICONTROL Delete element]**.
 
   ![](assets/quarantine-delete-address.png)
 
-* Selecione um endereço e altere seu **[!UICONTROL Status]** para **[!UICONTROL Valid]**.
+* Select um endereço e altere seu **[!UICONTROL Status]** para **[!UICONTROL Valid]**.
 
   ![](assets/quarantine-valid-status.png)
 
